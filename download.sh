@@ -36,6 +36,7 @@ repos=(
   "https://github.com/anhdat1024/android_kernel_samsung_sm7325.git kernel/samsung/sm7325"
   "https://github.com/anhdat1024/android_hardware_dolby.git hardware/dolby"
   "https://github.com/anhdat1024/hardware_samsung-extra_interfaces.git -b 15.0 hardware/samsung-ext/interfaces"
+  "https://github.com/anhdat1024/android_vendor_bcr.git vendor/bcr"
 )
 
 # ===========================
