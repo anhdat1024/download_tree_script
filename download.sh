@@ -29,8 +29,8 @@ sleep 1
 # 📦  DANH SÁCH REPO
 # ===========================
 repos=(
-  "https://github.com/anhdat1024/android_device_samsung_a52sxq.git device/samsung/a52sxq"
-  "https://github.com/anhdat1024/android_device_samsung_sm7325-common.git device/samsung/sm7325-common"
+  "https://github.com/anhdat1024/android_device_samsung_a52sxq.git -b 16.0-InfinityX device/samsung/a52sxq"
+  "https://github.com/anhdat1024/android_device_samsung_sm7325-common.git -b 16.0-InfinityX device/samsung/sm7325-common"
   "https://github.com/anhdat1024/android_vendor_samsung_a52sxq.git vendor/samsung/a52sxq"
   "https://github.com/anhdat1024/android_vendor_samsung_sm7325-common.git vendor/samsung/sm7325-common"
   "https://github.com/anhdat1024/android_kernel_samsung_sm7325.git kernel/samsung/sm7325"
@@ -81,8 +81,8 @@ echo -e "${GREEN}✔ Repo sync hoàn tất${RESET}"
 # 🔑  CLONE KEYS
 # ===========================
 echo -e "\n${CYAN}${BOLD}==> Cloning keys...${RESET}"
-[ -d vendor/lineage-priv/keys ] && rm -rf vendor/lineage-priv/keys
-git clone https://github.com/anhdat1024/keys.git vendor/lineage-priv/keys
+[ -d vendor_infinity-priv_keys ] && rm -rf vendor_infinity-priv_keys
+git clone https://github.com/ProjectInfinity-X/vendor_infinity-priv_keys vendor/infinity-priv/keys
 echo -e "${GREEN}✔ Keys đã clone xong${RESET}"
 
 # ===========================
