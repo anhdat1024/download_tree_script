@@ -29,13 +29,13 @@ sleep 1
 # 📦  DANH SÁCH REPO
 # ===========================
 repos=(
-  "https://github.com/anhdat1024/android_device_samsung_a52sxq.git device/samsung/a52sxq"
-  "https://github.com/anhdat1024/android_device_samsung_sm7325-common.git device/samsung/sm7325-common"
+  "https://github.com/anhdat1024/android_device_samsung_a52sxq.git -b 15.0 device/samsung/a52sxq"
+  "https://github.com/anhdat1024/android_device_samsung_sm7325-common.git -b 15.0 device/samsung/sm7325-common"
   "https://github.com/anhdat1024/android_vendor_samsung_a52sxq.git vendor/samsung/a52sxq"
   "https://github.com/anhdat1024/android_vendor_samsung_sm7325-common.git vendor/samsung/sm7325-common"
   "https://github.com/anhdat1024/android_kernel_samsung_sm7325.git kernel/samsung/sm7325"
   "https://github.com/anhdat1024/android_hardware_dolby.git hardware/dolby"
-  "https://github.com/anhdat1024/hardware_samsung-extra_interfaces.git -b 16.0 hardware/samsung-ext/interfaces"
+  "https://github.com/anhdat1024/hardware_samsung-extra_interfaces.git -b 15.0 hardware/samsung-ext/interfaces"
 )
 
 # ===========================
