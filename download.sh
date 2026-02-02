@@ -29,12 +29,12 @@ sleep 1
 # 📦  DANH SÁCH REPO
 # ===========================
 repos=(
-  "https://github.com/anhdat1024/android_device_samsung_a52sxq.git -b 16.1-InfinityX device/samsung/a52sxq"
-  "https://github.com/anhdat1024/android_device_samsung_sm7325-common.git -b 16.1-InfinityX device/samsung/sm7325-common"
+  "https://github.com/anhdat1024/android_device_samsung_a52sxq.git -b 16.2-InfinityX device/samsung/a52sxq"
+  "https://github.com/anhdat1024/android_device_samsung_sm7325-common.git -b 16.2-InfinityX device/samsung/sm7325-common"
   "https://github.com/anhdat1024/android_vendor_samsung_a52sxq.git vendor/samsung/a52sxq"
   "https://github.com/anhdat1024/android_vendor_samsung_sm7325-common.git vendor/samsung/sm7325-common"
   "https://github.com/anhdat1024/android_kernel_samsung_sm7325.git kernel/samsung/sm7325"
-  "https://github.com/LineageOS/android_hardware_samsung_slsi_nfc.git hardware/samsung_slsi/nfc"
+  "https://github.com/LineageOS/android_hardware_samsung_slsi_nfc.git -b lineage-23.2 hardware/samsung_slsi/nfc"
   "https://github.com/anhdat1024/android_hardware_dolby.git hardware/dolby"
   "https://github.com/anhdat1024/hardware_samsung-extra_interfaces.git -b 16.0 hardware/samsung-ext/interfaces"
   "https://github.com/anhdat1024/android_vendor_bcr.git vendor/bcr"
@@ -69,7 +69,7 @@ done
 # ===========================
 echo -e "\n${CYAN}${BOLD}==> Cloning LineageOS hardware/samsung...${RESET}"
 [ -d hardware/samsung ] && rm -rf hardware/samsung
-git clone https://github.com/LineageOS/android_hardware_samsung.git -b lineage-23.1 hardware/samsung
+git clone https://github.com/LineageOS/android_hardware_samsung.git -b lineage-23.2 hardware/samsung
 echo -e "${GREEN}✔ Đã thay thế hardware/samsung${RESET}"
 
 # ===========================
